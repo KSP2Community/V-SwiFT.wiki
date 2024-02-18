@@ -60,6 +60,8 @@ This transformer takes one "parameter" which is `Transforms`, which is a list of
 }
 ```
 
+Note with the transform activator: All transforms you will be wanting to "activate" should be deactivated by default in unity
+
 #### MaterialSwapper
 
 This transformer takes one "parameter" which is `Swaps`, which is a dictionary of material swaps of `from,to`
