@@ -48,3 +48,6 @@ An example patch to add a variant is like the following:
     }
 }
 ```
+
+For example purposes with the transform activations, this is a part set up in unity for those transform activations, note how a lot of them are disabled by default
+![image](https://github.com/KSP2Community/V-SwiFT/assets/10365484/a683b9b9-16f3-4133-af78-6f96845d92ec)
